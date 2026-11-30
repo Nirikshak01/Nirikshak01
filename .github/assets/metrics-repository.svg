@@ -123,11 +123,11 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="198.1826704205492" height="8" fill="#44a51c"/>
-                    <rect mask="url(#languages-bar)" x="198.1826704205492" y="0" width="151.8566425273646" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="350.0393129479138" y="0" width="78.39474433407538" height="8" fill="#A97BFF"/>
-                    <rect mask="url(#languages-bar)" x="428.43405728198917" y="0" width="22.193783456506704" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="450.6278407384959" y="0" width="9.372159261504112" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="189.92177209765913" height="8" fill="#44a51c"/>
+                    <rect mask="url(#languages-bar)" x="189.92177209765913" y="0" width="145.5267637296272" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="335.4485358272863" y="0" width="94.30129262029628" height="8" fill="#A97BFF"/>
+                    <rect mask="url(#languages-bar)" x="429.7498284475826" y="0" width="21.26867437332911" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="451.0185028209117" y="0" width="8.981497179088304" height="8" fill="#00ADD8"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -139,7 +139,7 @@
                                 QML
                             </div>
                             <small>
-                                <div>43.08%</div>
+                                <div>41.29%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -150,7 +150,7 @@
                                 Kotlin
                             </div>
                             <small>
-                                <div>17.04%</div>
+                                <div>20.5%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -161,7 +161,7 @@
                                 Go
                             </div>
                             <small>
-                                <div>2.04%</div>
+                                <div>1.95%</div>
                             </small>
                         </div>
                     </section>
@@ -174,7 +174,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>33.01%</div>
+                                <div>31.64%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -185,7 +185,7 @@
                                 Shell
                             </div>
                             <small>
-                                <div>4.82%</div>
+                                <div>4.62%</div>
                             </small>
                         </div>
                     </section>
